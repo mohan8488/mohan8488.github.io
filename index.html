@@ -253,7 +253,16 @@
         <!-- pads -->
         <circle class="pad" cx="40" cy="60" r="7"/>
         <circle class="pad" cx="40" cy="280" r="7"/>
-        <circle class="pad" cx="400" cy="70" r="7"/>
+        <!-- globe around the WEB pad -->
+        <g stroke="rgba(233,239,233,.35)" stroke-width="1.5" fill="none">
+          <circle cx="400" cy="70" r="22" fill="var(--board)"/>
+          <circle cx="400" cy="70" r="22" fill="rgba(98,198,239,.08)" stroke="none"/>
+          <ellipse cx="400" cy="70" rx="9" ry="22"/>
+          <line x1="378" y1="70" x2="422" y2="70"/>
+          <path d="M381 59 Q400 63 419 59"/>
+          <path d="M381 81 Q400 77 419 81"/>
+        </g>
+        <circle class="pad" cx="400" cy="70" r="6"/>
         <!-- phone outline around the APP pad -->
         <rect x="381" y="246" width="38" height="66" rx="7" fill="var(--board)" stroke="rgba(233,239,233,.35)" stroke-width="1.5"/>
         <rect x="386" y="256" width="28" height="44" rx="2" fill="rgba(92,240,143,.08)"/>
@@ -279,7 +288,7 @@
         <!-- labels -->
         <text class="silk" x="40" y="44" text-anchor="middle">SENSOR</text>
         <text class="silk" x="40" y="306" text-anchor="middle">PWR</text>
-        <text class="silk" x="400" y="54" text-anchor="middle">WEB</text>
+        <text class="silk" x="400" y="38" text-anchor="middle">WEB</text>
         <text class="silk" x="400" y="328" text-anchor="middle">APP</text>
       </svg>
     </header>
